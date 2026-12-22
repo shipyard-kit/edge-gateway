@@ -171,3 +171,13 @@ Functions 时不计入该配额（[官方说明](https://developers.cloudflare.c
 密钥按环境存放在 `secret/data/edge-gateway/{prod,uat}`，通过 GitHub OIDC 和各环境独立
 Vault role 读取。上游参数禁止密码、查询参数和网关自身域名，避免凭据落入输入或递归调用。
 发布后检查 Accounts 公开计划接口、认证入口、Billing readiness，以及路由、模式和 commit 响应头。
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+- **Primary License**: [Apache-2.0](LICENSE)
+- **Supplemental Addendum**: [NO CLAUDE License (`MITNC-1.0`)](LICENSE-MITNC-1.0) (upstream reference: <https://github.com/the-shop/mitnc>)
+- **SPDX Expression**: `Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+The supplemental `MITNC-1.0` addendum applies to Shipyard original works and modifications only. It is a source-available addendum (not OSI-approved open source); existing upstream and third-party license notices remain intact.
